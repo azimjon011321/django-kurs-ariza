@@ -1,0 +1,12 @@
+<form method="post">
+{% csrf_token %}
+<!-- avtomatik -->
+{{ form.as_div }}
+<!-- bitta maydonni qo'lda -->
+<div class="mb-3">
+{{ form.baho.label_tag }}
+{{ form.baho }}
+{{ form.baho.errors }}
+</div>
+<button>Yuborish</button>
+</form>
